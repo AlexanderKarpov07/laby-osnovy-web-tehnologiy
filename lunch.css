@@ -275,3 +275,39 @@ main section {
     }
 
 }
+
+.dish.selected {
+    border-color: tomato;
+}
+
+#empty-order {
+    color: gray;
+}
+
+.order-item {
+    margin-bottom: 25px;
+}
+
+.order-item h4,
+.order-total h4 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.order-item p,
+.order-total p {
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 18px;
+}
+
+.order-total {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+#total-price {
+    font-size: 22px;
+}
