@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+
+.feedback-page {
+    width: 500px;
+    margin: 40px auto;
+}
+
+
+.feedback-form h1 {
+    font-size: 28px;
+}
+
+
+.feedback-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+
+.feedback-form p {
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+
+.feedback-form input[type="text"],
+.feedback-form select,
+.feedback-form textarea {
+    width: 100%;
+    padding: 8px;
+}
+
+
+.feedback-form textarea {
+    height: 180px;
+}
+
+
+.checkbox {
+    margin-top: 15px;
+}
+
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+}
+
+
+.login-page {
+    min-height: 100vh;
+
+    background-image: url("images/food.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.login-form {
+    width: 350px;
+    padding: 30px;
+
+    background-color: white;
+}
+
+
+.login-form h1 {
+    text-align: center;
+}
+
+
+.login-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 8px;
+}
