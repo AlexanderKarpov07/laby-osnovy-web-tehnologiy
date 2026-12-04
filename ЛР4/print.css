@@ -1,0 +1,56 @@
+
+
+body {
+    display: block;
+
+    background: white;
+
+    color: black;
+}
+
+
+nav {
+    display: none;
+}
+
+
+.dish {
+    filter: none;
+
+    border: 1px solid #999;
+}
+
+
+.dish button {
+    display: none;
+}
+
+
+.form-buttons {
+    display: none;
+}
+
+
+footer {
+    background: white;
+
+    color: black;
+
+    border-top: 1px solid black;
+}
+
+
+footer p,
+footer a {
+    color: black;
+}
+
+
+.dish {
+    break-inside: avoid;
+}
+
+
+section {
+    break-inside: avoid;
+}
