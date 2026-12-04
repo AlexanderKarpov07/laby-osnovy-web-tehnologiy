@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Собрать ланч</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lunch.css">
+    <link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Food Construct</h1>
+            <nav>
+                <a href="index.html">О нас</a>
+                <a href="lunch.html" class="active">Собрать ланч</a>
+                <a href="#">Заказы</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section>
+                <h2>Выберите суп</h2>
+                <div class="filters" data-category="soup">
+                    <button type="button" data-kind="fish" aria-pressed="false">Рыбный</button>
+                    <button type="button" data-kind="meat" aria-pressed="false">Мясной</button>
+                    <button type="button" data-kind="veg" aria-pressed="false">Вегетарианский</button>
+                </div>
+                <div class="dishes" id="soups"></div>
+            </section>
+
+            <section>
+                <h2>Выберите главное блюдо</h2>
+                <div class="filters" data-category="main">
+                    <button type="button" data-kind="fish" aria-pressed="false">Рыбное</button>
+                    <button type="button" data-kind="meat" aria-pressed="false">Мясное</button>
+                    <button type="button" data-kind="veg" aria-pressed="false">Вегетарианское</button>
+                </div>
+                <div class="dishes" id="main-dishes"></div>
+            </section>
+
+            <section>
+                <h2>Выберите салат или стартер</h2>
+                <div class="filters" data-category="salad">
+                    <button type="button" data-kind="fish" aria-pressed="false">Рыбный</button>
+                    <button type="button" data-kind="meat" aria-pressed="false">Мясной</button>
+                    <button type="button" data-kind="veg" aria-pressed="false">Вегетарианский</button>
+                </div>
+                <div class="dishes" id="salads"></div>
+            </section>
+
+            <section>
+                <h2>Выберите напиток</h2>
+                <div class="filters" data-category="drink">
+                    <button type="button" data-kind="cold" aria-pressed="false">Холодный</button>
+                    <button type="button" data-kind="hot" aria-pressed="false">Горячий</button>
+                </div>
+                <div class="dishes" id="drinks"></div>
+            </section>
+
+            <section>
+                <h2>Выберите десерт</h2>
+                <div class="filters" data-category="dessert">
+                    <button type="button" data-kind="small" aria-pressed="false">Маленькая порция</button>
+                    <button type="button" data-kind="medium" aria-pressed="false">Средняя порция</button>
+                    <button type="button" data-kind="large" aria-pressed="false">Большая порция</button>
+                </div>
+                <div class="dishes" id="desserts"></div>
+            </section>
+
+            <section class="order-section">
+                <h2>Сделать заказ</h2>
+
+                <form class="order-form" id="order-form" action="https://httpbin.org/post" method="post">
+                    <div class="order-column">
+                        <h3>Ваш заказ</h3>
+                        <p id="empty-order">Ничего не выбрано</p>
+
+                        <div id="order-details" hidden>
+                            <div class="order-item">
+                                <h4>Суп</h4>
+                                <p id="selected-soup">Блюдо не выбрано</p>
+                            </div>
+
+                            <div class="order-item">
+                                <h4>Главное блюдо</h4>
+                                <p id="selected-main">Блюдо не выбрано</p>
+                            </div>
+
+                            <div class="order-item">
+                                <h4>Салат или стартер</h4>
+                                <p id="selected-salad">Блюдо не выбрано</p>
+                            </div>
+
+                            <div class="order-item">
+                                <h4>Напиток</h4>
+                                <p id="selected-drink">Напиток не выбран</p>
+                            </div>
+
+                            <div class="order-item">
+                                <h4>Десерт</h4>
+                                <p id="selected-dessert">Десерт не выбран</p>
+                            </div>
+
+                            <div class="order-total">
+                                <h4>Стоимость заказа</h4>
+                                <p id="total-price">0₽</p>
+                            </div>
+                        </div>
+
+                        <input type="hidden" id="order-soup" name="soup" value="">
+                        <input type="hidden" id="order-main" name="main-dish" value="">
+                        <input type="hidden" id="order-salad" name="salad" value="">
+                        <input type="hidden" id="order-drink" name="drink" value="">
+                        <input type="hidden" id="order-dessert" name="dessert" value="">
+
+                        <label for="comment">Комментарий к заказу</label>
+                        <textarea id="comment" name="comment"></textarea>
+                    </div>
+
+                    <div class="order-column">
+                        <h3>Ваши данные</h3>
+
+                        <label for="customer-name">Имя</label>
+                        <input type="text" id="customer-name" name="customer-name">
+
+                        <label for="customer-email">Email</label>
+                        <input type="email" id="customer-email" name="customer-email">
+
+                        <label class="checkbox-line">
+                            <input type="checkbox" name="newsletter">
+                            Получать информацию о скидках и акциях
+                        </label>
+
+                        <label for="phone">Номер телефона</label>
+                        <input type="tel" id="phone" name="phone">
+
+                        <label for="address">Адрес доставки</label>
+                        <input type="text" id="address" name="address">
+                        <p class="hint">Доставка осуществляется только по Москве</p>
+
+                        <p class="delivery-title">Время доставки:</p>
+
+                        <label class="radio-line">
+                            <input type="radio" name="delivery" value="fast">
+                            Как можно скорее
+                        </label>
+
+                        <label class="radio-line">
+                            <input type="radio" name="delivery" value="time">
+                            К указанному времени
+                        </label>
+
+                        <label for="delivery-time">Укажите время доставки</label>
+                        <input type="time" id="delivery-time" name="delivery-time">
+                        <p class="hint">Доступное время доставки с 7:00 до 23:00</p>
+
+                        <div class="form-buttons">
+                            <button type="reset">Сбросить</button>
+                            <button type="submit">Отправить</button>
+                        </div>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer id="contacts">
+        <div class="container">
+            <p>Позвонить нам <a href="tel:+70000000000">+7-000-000-00-00</a></p>
+        </div>
+    </footer>
+
+    <script src="menu-data.js"></script>
+    <script src="lunch.js"></script>
+</body>
+</html>
