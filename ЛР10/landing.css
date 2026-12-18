@@ -1,0 +1,90 @@
+body {
+    --green: #123e31;
+    --lime: #c6f575;
+    background: #fcfbf6;
+    color: var(--green);
+}
+
+.container {
+    max-width: 1140px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.brand, h1, h2 {
+    letter-spacing: -0.045em;
+}
+
+.hero {
+    background: var(--green);
+    color: white;
+}
+
+.hero img {
+    min-height: 240px;
+}
+
+.tag {
+    color: var(--lime);
+    font-weight: 600;
+}
+
+h1 {
+    line-height: 1;
+}
+
+.btn {
+    --bs-btn-color: white;
+    --bs-btn-bg: var(--green);
+    --bs-btn-hover-color: white;
+    --bs-btn-hover-bg: #28614e;
+    --bs-btn-active-bg: #0c3025;
+    --bs-btn-active-color: white;
+    font-weight: 600;
+}
+
+.hero .btn {
+    --bs-btn-color: var(--green);
+    --bs-btn-bg: var(--lime);
+    --bs-btn-hover-color: var(--green);
+    --bs-btn-hover-bg: white;
+}
+
+.btn:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+}
+
+.hero .btn:focus-visible {
+    outline-color: white;
+}
+
+.icon {
+    width: 48px;
+    height: 48px;
+    padding: 10px;
+    background: #e7f3d9;
+    border-radius: 16px;
+    margin-bottom: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+
+.cta {
+    background: var(--lime);
+}
+
+.form-control:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px #123e3126;
+}
