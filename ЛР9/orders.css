@@ -1,0 +1,164 @@
+.container {
+    max-width: 1080px;
+}
+
+.scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 760px;
+}
+
+th, td {
+    border: 0;
+    border-block: 1px solid #ddd;
+    padding: 18px 10px;
+}
+
+td:nth-child(3), th:nth-child(3) {
+    text-align: left;
+    width: 34%;
+}
+
+td:last-child {
+    white-space: nowrap;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    background: #f1f0ec;
+    padding: 10px 18px;
+    font: inherit;
+    cursor: pointer;
+}
+
+td button, .heading button {
+    background: transparent;
+    padding: 6px;
+    vertical-align: middle;
+}
+
+button:hover {
+    color: tomato;
+}
+
+button:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+dialog {
+    width: min(540px, 94vw);
+    max-height: 92vh;
+    padding: 22px;
+    border: 0;
+    border-radius: 10px;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+dialog::backdrop {
+    background: #0005;
+}
+
+.heading, .buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.heading {
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+}
+
+.heading button {
+    font-size: 24px;
+}
+
+.heading h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.buttons {
+    justify-content: flex-end;
+    border-top: 1px solid #ddd;
+    padding-top: 16px;
+    margin-top: 16px;
+}
+
+.save, .remove {
+    color: white;
+    background: #237b3e;
+}
+
+.remove {
+    background: #bb1818;
+}
+
+.save:hover, .remove:hover {
+    color: white;
+    filter: brightness(.9);
+}
+
+.pair {
+    display: grid;
+    grid-template-columns: 39% 1fr;
+    gap: 8px;
+    margin: 8px 0;
+    align-items: center;
+}
+
+fieldset {
+    margin: 0;
+    padding: 0;
+    border: none;
+    min-width: 0;
+}
+
+input:not([type=radio]), textarea {
+    width: 100%;
+    min-width: 0;
+    font: inherit;
+    padding: 5px;
+}
+
+textarea {
+    margin-top: 8px;
+    resize: vertical;
+}
+
+label {
+    display: block;
+}
+
+h3, label[for=comment] {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 16px 0 8px;
+}
+
+#error {
+    color: #b31616;
+}
+
+p:empty {
+    display: none;
+}
+
+@media (max-width: 560px) {
+    .pair {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+}
+
+th:nth-child(2), td:nth-child(2) {
+    width: 18%;
+}

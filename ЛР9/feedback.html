@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Обратная связь</title>
+
+    <link rel="stylesheet" href="forms.css">
+</head>
+
+<body>
+
+    <main class="feedback-page">
+
+        <form class="feedback-form"
+              action="https://httpbin.org/post"
+              method="post"
+              enctype="multipart/form-data">
+
+            <h1>Форма обратной связи</h1>
+
+
+            <label for="name">ФИО</label>
+            <input type="text" id="name" name="name">
+
+
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email">
+
+
+            <p>Откуда вы узнали о нас?</p>
+
+            <label>
+                <input checked type="radio" name="source" value="friends">
+                Рассказали друзья
+            </label>
+
+            <label>
+                <input type="radio" name="source" value="internet">
+                Реклама в интернете
+            </label>
+
+
+            <label for="type">Тип обращения</label>
+
+            <select id="type" name="type">
+                <option value="complaint">Жалоба</option>
+                <option value="suggestion">Предложение</option>
+            </select>
+
+
+            <label for="message">Текст сообщения</label>
+
+            <textarea id="message" name="message"></textarea>
+
+
+            <label for="file">Вложение</label>
+            <input type="file" id="file" name="file">
+
+
+            <label class="checkbox">
+                <input type="checkbox" name="agreement">
+                Даю согласие на обработку персональных данных
+            </label>
+
+
+            <button type="submit">Отправить</button>
+
+        </form>
+
+    </main>
+
+</body>
+
+</html>
